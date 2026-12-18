@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanternfall — Duels of the Drowned Court</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0a1226;
+               display: flex; align-items: center; justify-content: center; }
+  #game { display: block; touch-action: none; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden;
+            clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Lanternfall, a card game: play cards into three channels with wax, answer the rival's telegraphed intent, and snuff every rival lantern before yours go out. Keys 1 to 7 pick a card, Q W E choose a channel, Enter ends the turn, B burns a card for wax."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
